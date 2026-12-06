@@ -6,7 +6,7 @@ The studio is the Federation's AI minds frontend: the Spectacle/Aria front page 
 
 ## Live
 
-[https://keywebco.github.io/nextxus-ai-minds-lab/](https://keywebco.github.io/nextxus-ai-minds-lab/)
+[https://next-xus.net/nextxus-ai-minds-lab/](https://next-xus.net/nextxus-ai-minds-lab/)
 
 ## What's inside
 
@@ -22,4 +22,4 @@ Full stack requires MongoDB plus the FastAPI backend (Render.com recommended). T
 
 ---
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).
